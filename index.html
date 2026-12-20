@@ -4,13 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gabriel Cardoso | Desenvolvedor Full Stack Júnior</title>
+  <meta name="description" content="Portfólio de Gabriel Cardoso do Nascimento, estudante de Engenharia da Computação e desenvolvedor Full Stack Júnior: projetos com Node.js, MySQL e JavaScript.">
   <link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
 
   <!-- ILUSTRAÇÃO DE CAVALEIRO MEGALOMANÍACA AO FUNDO -->
-  <svg class="knight-bg-watermark" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <svg class="knight-bg-watermark" aria-hidden="true" viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
     <defs>
       <radialGradient id="knightGlow" cx="50%" cy="50%" r="50%">
         <stop offset="0%" stop-color="#d4af37" stop-opacity="0.25"/>
@@ -61,12 +62,12 @@
   </svg>
 
   <!-- CURSOR TÁTICO PERSONALIZADO -->
-  <div class="cursor-ring" id="cursor-ring">
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true">
     <div class="cursor-dot-inner"></div>
   </div>
 
   <!-- ANIMAÇÃO DE ENTRADA: ESTANDARTE DO CAVALEIRO -->
-  <div id="gate-overlay" class="gate-overlay">
+  <div id="gate-overlay" class="gate-overlay" aria-hidden="true">
     <div class="gate-left"></div>
     <div class="gate-right"></div>
     <div class="gate-lock">
@@ -85,7 +86,7 @@
         <path d="M12 1L2 5V12C2 18.5 6.3 24.3 12 25.5C17.7 24.3 22 18.5 22 12V5L12 1Z" stroke="#d4af37" stroke-width="2" fill="rgba(212,175,55,0.1)"/>
         <path d="M12 5V21M7 11H17" stroke="#009246" stroke-width="2"/>
       </svg>
-      G. Nascimento
+      Gabriel Cardoso
     </a>
     <nav>
       <ul class="nav-links">
@@ -128,7 +129,7 @@
       <div class="card profile-card">
         <div class="knight-portrait-wrapper">
           <div class="knight-portrait-inner">
-            <img src="assets/perfil.jpg" alt="Foto de Gabriel Cardoso Do Nascimento" onerror="this.src='https://via.placeholder.com/300x300/0d1628/d4af37?text=Gabriel+Cardoso'">
+            <img src="assets/perfil.jpg" alt="Foto de Gabriel Cardoso do Nascimento" width="480" height="640" decoding="async">
           </div>
           <div class="portrait-italy-badge" title="Cavaliere Azzurro">
             <span></span><span></span><span></span>
@@ -137,11 +138,11 @@
 
         <div class="profile-text">
           <p class="paragraph-reveal" style="font-size: 1.05rem; line-height: 1.8; margin-bottom: 1.2rem;">
-            Olá! Sou <strong>Gabriel Cardoso Do Nascimento</strong>, estudante de <strong>Engenharia da Computação no Centro Universitário Ingá (Uningá)</strong>. Atualmente, estou a construir a minha base técnica e focado em dar o meu primeiro passo no mercado de tecnologia como <strong>Desenvolvedor Full Stack Júnior / Estagiário</strong>.
+            Olá! Sou <strong>Gabriel Cardoso do Nascimento</strong>, estudante de <strong>Engenharia da Computação no Centro Universitário Ingá (Uningá)</strong>. Atualmente, estou construindo minha base técnica e focado em dar meu primeiro passo no mercado de tecnologia como <strong>Desenvolvedor Full Stack Júnior / Estagiário</strong>.
           </p>
 
           <p class="paragraph-reveal" style="font-size: 1.05rem; line-height: 1.8; color: var(--text-muted); margin-bottom: 1.2rem; transition-delay: 0.2s;">
-            A minha jornada académica tem-me ensinado a valorizar a lógica estruturada, a resolução de problemas e a disciplina. Em paralelo aos estudos, dedico-me a aprender ferramentas modernas de desenvolvimento web (como JavaScript, Node.js e bases de dados) e a colocar a mão na massa com projetos práticos no GitHub.
+            Minha jornada acadêmica tem me ensinado a valorizar a lógica estruturada, a resolução de problemas e a disciplina. Em paralelo aos estudos, me dedico a aprender ferramentas modernas de desenvolvimento web (como JavaScript, Node.js e bancos de dados) e a colocar a mão na massa com projetos práticos no GitHub.
           </p>
 
           <p class="paragraph-reveal" style="font-size: 1.05rem; line-height: 1.8; color: var(--text-muted); transition-delay: 0.4s;">
@@ -230,8 +231,8 @@
               </div>
 
               <div class="channel-links" style="margin-top: 1rem; display: flex; gap: 1rem;">
-                <a href="https://github.com/EzaquielAngel" target="_blank" class="btn btn-outline" style="flex: 1; justify-content: center;">GitHub ↗</a>
-                <a href="https://www.linkedin.com/in/gabriel-cardoso-do-nascimento" target="_blank" class="btn btn-outline" style="flex: 1; justify-content: center;">LinkedIn ↗</a>
+                <a href="https://github.com/EzaquielAngel" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="flex: 1; justify-content: center;">GitHub ↗</a>
+                <a href="https://www.linkedin.com/in/gabriel-cardoso-do-nascimento" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="flex: 1; justify-content: center;">LinkedIn ↗</a>
               </div>
             </div>
           </div>
@@ -266,9 +267,10 @@
   </main>
 
   <footer class="footer">
-    <p>&copy; 2026 Gabriel Cardoso Do Nascimento &bull; Cavaliere del Codice</p>
+    <p>&copy; 2026 Gabriel Cardoso do Nascimento &bull; Cavaliere del Codice</p>
   </footer>
 
+  <script src="js/shared.js" defer></script>
   <script type="module" src="js/main.js"></script>
 </body>
 </html>

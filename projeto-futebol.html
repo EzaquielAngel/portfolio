@@ -9,12 +9,13 @@
 </head>
 <body>
 
-  <!-- CURSOR PERSONALIZADO -->
-  <div class="cursor-dot" id="cursor-dot"></div>
-  <div class="cursor-ring" id="cursor-ring"></div>
+  <!-- CURSOR TÁTICO PERSONALIZADO -->
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true">
+    <div class="cursor-dot-inner"></div>
+  </div>
 
   <!-- ANIMAÇÃO DE ENTRADA: ESTANDARTE DO CAVALEIRO -->
-  <div id="gate-overlay" class="gate-overlay">
+  <div id="gate-overlay" class="gate-overlay" aria-hidden="true">
     <div class="gate-left"></div>
     <div class="gate-right"></div>
     <div class="gate-lock">
@@ -37,6 +38,7 @@
     <nav>
       <ul class="nav-links">
         <li><a href="index.html#sobre">O Cavaleiro</a></li>
+        <li><a href="index.html#habilidades">Biblioteca</a></li>
         <li><a href="index.html#projetos">Conquistas</a></li>
         <li><a href="index.html#contato">Convocação</a></li>
       </ul>
@@ -61,9 +63,11 @@
         </h3>
       </div>
       <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.5rem; text-align: left; line-height: 1.7;">
-        A interface foi concebida para refletir a imersão de um grande ecossistema esportivo. O painel centraliza a seleção de mandantes e visitantes, controle dinâmico de velocidade de simulação e parâmetros de arbitragem ao vivo.
+        A interface foi pensada para refletir a imersão de um grande ecossistema esportivo. O painel centraliza a seleção de mandantes e visitantes, controle dinâmico de velocidade de simulação e parâmetros de arbitragem ao vivo.
       </p>
-      <img src="assets/projeto-futebol.png" alt="European Nights Preview" style="width: 100%; max-height: 500px; object-fit: contain; border-radius: 8px; border: 1px solid var(--border-subtle); background: #040811; padding: 0.5rem;" onerror="this.src='https://via.placeholder.com/800x450/0d1628/d4af37?text=European+Nights+Preview'">
+      <div class="media-showcase">
+        <img class="media-img" src="assets/projeto-futebol.png" alt="Painel principal do simulador European Nights, com seleção de clubes e controle de velocidade" loading="lazy" decoding="async">
+      </div>
       <p style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-gold); margin-top: 1rem;">
         [ Painel principal com seleção de clubes, atributos dinâmicos (ATA/DEF) e controle de velocidade em tempo real ]
       </p>
@@ -77,10 +81,31 @@
       </p>
       <ul style="color: var(--text-muted); line-height: 1.8; padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.8rem;">
         <li><strong>Motor de Simulação Ao Vivo (90' + VAR + Subs):</strong> Processamento dinâmico de eventos de partidas, calculando atributos de ataque (ATA) e defesa (DEF) quadro a quadro.</li>
-        <li><strong>Controle de Velocidade Dinâmico:</strong> Permite ao utilizador ajustar a velocidade da simulação de 0.5x até 3.0x com atualização fluida de interface.</li>
-        <li><strong>Persistência com MySQL:</strong> Estrutura de banco de dados relacional projetada para guardar estados de equipas, plantéis, estatísticas de atletas e dados de carreira.</li>
-        <li><strong>Gestão de Elencos & Mercado:</strong> Módulos dedicados para gerir plantéis, táticas de equipa, estádios e transferências.</li>
+        <li><strong>Controle de Velocidade Dinâmico:</strong> Permite ao usuário ajustar a velocidade da simulação de 0.5x até 3.0x com atualização fluida de interface.</li>
+        <li><strong>Persistência com MySQL:</strong> Estrutura de banco de dados relacional projetada para armazenar estados de times, elencos, estatísticas de atletas e dados de carreira.</li>
+        <li><strong>Gestão de Elencos & Mercado:</strong> Módulos dedicados para gerenciar elencos, táticas de time, estádios e transferências.</li>
       </ul>
+    </div>
+
+    <!-- Demonstração em vídeo: aparece quando assets/futebol-funcionamento.mp4 estiver publicado -->
+    <div class="card reveal" data-optional-block style="margin-bottom: 2.5rem; text-align: center; padding: 2rem;">
+      <div class="section-header" style="margin-bottom: 1rem;">
+        <h3 style="font-family: var(--font-display); color: var(--accent-gold); font-size: 1.25rem;">
+          03. Simulador em Ação: Partida em Tempo Real
+        </h3>
+      </div>
+      <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.5rem; text-align: left; line-height: 1.7;">
+        Gravação do simulador em funcionamento, mostrando a interface e a simulação de uma partida em tempo real.
+      </p>
+      <div class="media-showcase">
+        <video class="demo-video media-video" data-optional autoplay muted loop playsinline controls preload="metadata" poster="assets/futebol-funcionamento-poster.jpg" aria-label="Demonstração do simulador European Nights em funcionamento">
+          <source src="assets/futebol-funcionamento.mp4" type="video/mp4">
+          Seu navegador não reproduz vídeo. <a href="assets/futebol-funcionamento.mp4">Baixar a demonstração (MP4)</a>.
+        </video>
+      </div>
+      <p style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-gold); margin-top: 1rem;">
+        [ European Nights em execução: interface e simulação ao vivo ]
+      </p>
     </div>
 
     <!-- Grid Detalhado de Tecnologias -->
@@ -110,58 +135,16 @@
       </div>
     </div>
 
-    <div class="hero-actions" style="justify-content: flex-start;">
-      <a href="index.html" class="btn btn-outline">Voltar ao Portfólio</a>
+    <div class="hero-actions" style="justify-content: flex-start; gap: 1.2rem;">
+      <a href="https://github.com/EzaquielAngel/Simulador-partidas-futebol" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Inspecionar Código no GitHub ↗</a>
+      <a href="index.html#projetos" class="btn btn-outline">← Voltar para Conquistas</a>
     </div>
   </main>
 
   <footer class="footer">
-    <p>&copy; 2026 Gabriel Cardoso Do Nascimento &bull; Cavaliere del Codice</p>
+    <p>&copy; 2026 Gabriel Cardoso do Nascimento &bull; Cavaliere del Codice</p>
   </footer>
 
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      // 1. Estandarte de Entrada
-      const gateOverlay = document.getElementById('gate-overlay');
-      if (gateOverlay) {
-        setTimeout(() => gateOverlay.classList.add('open'), 250);
-      }
-
-      // 2. Cursor Personalizado
-      const dot = document.getElementById('cursor-dot');
-      const ring = document.getElementById('cursor-ring');
-      if (dot && ring && window.matchMedia('(pointer: fine)').matches) {
-        window.addEventListener('mousemove', (e) => {
-          dot.style.left = `${e.clientX}px`;
-          dot.style.top = `${e.clientY}px`;
-          ring.animate({ left: `${e.clientX}px`, top: `${e.clientY}px` }, { duration: 180, fill: 'forwards' });
-        });
-        document.addEventListener('mouseover', (e) => {
-          if (e.target.closest('a, button, .card, .skill-category')) {
-            ring.classList.add('active');
-          } else {
-            ring.classList.remove('active');
-          }
-        });
-      }
-
-      // 3. Efeito Spotlight
-      document.addEventListener('mousemove', (e) => {
-        document.querySelectorAll('.card, .skill-category').forEach((card) => {
-          const rect = card.getBoundingClientRect();
-          card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
-          card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
-        });
-      });
-
-      // 4. Scroll Reveal
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) entry.target.classList.add('visible');
-        });
-      }, { threshold: 0.1 });
-      document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
-    });
-  </script>
+  <script src="js/shared.js" defer></script>
 </body>
 </html>
